@@ -1,9 +1,9 @@
 # CS464 Assignment 05 · Fasiha Rohail · BSSE23041
-**Video (90–180 s):** 
+**Video:** https://youtu.be/_vqyV1yAMe8
 <p>
-<img src="Docs/level-1.png" width="320" alt="Top-down view of Level 1 in soft morning light: a small dark-green maze with the white capsule player at the top-left start, five gold coins along the corridors, one purple hazard block in the middle and a small glowing lamp beside the teal gate in the bottom-right corner">
-<img src="Docs/level-4.png" width="320" alt="Top-down view of Level 4, the ice cavern: a bigger maze in cold blue light with the player at the top-left, five coins spread around, purple hazard blocks and a long purple bar, and the cyan crystal lamp lighting up the gate in the bottom-right corner">
-<img src="Docs/build-framestats.png" width="240" alt="Level 5 running in the development build, a few seconds after it starts: the player is at the start of the maze with a coin and a purple hazard block ahead, the HUD shows full health, 3 lives, score 0 and the timer, and the FrameStats box in the bottom-left reads 2.2 ms per frame (worst 3.5), 68 batches and 0 B of GC allocation">
+<img src="Docs/level-1.png" width="320" alt="Top down view of Level 1 in soft morning light">
+<img src="Docs/level-4.png" width="320" alt="Top down view of Level 4, the ice cavern">
+<img src="Docs/build-framestats.png" width="240" alt="Level 5 running in the development build, a few seconds after it starts">
 </p>
 
 ## Screenshots of every level
